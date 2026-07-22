@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061108">
+  <meta name="description" content="Uma cena noturna com girassóis animados.">
+  <title>Girassóis Animados</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body class="not-loaded">
+  <main class="scene">
+    <h1 class="visually-hidden">Girassóis animados</h1>
+
+    <div class="night" aria-hidden="true">
+      <div class="moon"></div>
+      <div class="stars" id="stars"></div>
+    </div>
+
+    <div class="fireflies" id="fireflies" aria-hidden="true"></div>
+
+    <section class="sunflowers" aria-label="Três girassóis balançando ao vento">
+      <div class="sunflower sunflower--left" aria-label="Girassol à esquerda">
+        <div class="sunflower__plant">
+          <div class="sunflower__head">
+            <div class="sunflower__face">
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 0; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 1; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 2; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 3; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 4; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 5; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 6; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 7; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 8; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 9; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 10; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 11; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 12; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 13; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 14; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 15; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 16; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 17; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 18; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 19; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 0; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 1; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 2; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 3; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 4; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 5; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 6; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 7; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 8; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 9; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 10; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 11; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 12; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 13; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 14; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 15; --count: 16; --offset: 11.25deg"></span>
+              <div class="sunflower__center" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="sunflower__stem">
+            <span class="sunflower__leaf sunflower__leaf--1"></span>
+            <span class="sunflower__leaf sunflower__leaf--2"></span>
+            <span class="sunflower__leaf sunflower__leaf--3"></span>
+            <span class="sunflower__leaf sunflower__leaf--4"></span>
+          </div>
+        </div>
+      </div>
+      <div class="sunflower sunflower--center" aria-label="Girassol central">
+        <div class="sunflower__plant">
+          <div class="sunflower__head">
+            <div class="sunflower__face">
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 0; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 1; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 2; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 3; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 4; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 5; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 6; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 7; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 8; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 9; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 10; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 11; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 12; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 13; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 14; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 15; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 16; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 17; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 18; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 19; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 0; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 1; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 2; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 3; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 4; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 5; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 6; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 7; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 8; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 9; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 10; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 11; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 12; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 13; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 14; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 15; --count: 16; --offset: 11.25deg"></span>
+              <div class="sunflower__center" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="sunflower__stem">
+            <span class="sunflower__leaf sunflower__leaf--1"></span>
+            <span class="sunflower__leaf sunflower__leaf--2"></span>
+            <span class="sunflower__leaf sunflower__leaf--3"></span>
+            <span class="sunflower__leaf sunflower__leaf--4"></span>
+          </div>
+        </div>
+      </div>
+      <div class="sunflower sunflower--right" aria-label="Girassol à direita">
+        <div class="sunflower__plant">
+          <div class="sunflower__head">
+            <div class="sunflower__face">
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 0; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 1; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 2; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 3; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 4; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 5; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 6; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 7; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 8; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 9; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 10; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 11; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 12; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 13; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 14; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 15; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 16; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 17; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 18; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--outer" style="--i: 19; --count: 20; --offset: 0deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 0; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 1; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 2; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 3; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 4; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 5; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 6; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 7; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 8; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 9; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 10; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 11; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 12; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 13; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 14; --count: 16; --offset: 11.25deg"></span>
+              <span class="sunflower__petal sunflower__petal--inner" style="--i: 15; --count: 16; --offset: 11.25deg"></span>
+              <div class="sunflower__center" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="sunflower__stem">
+            <span class="sunflower__leaf sunflower__leaf--1"></span>
+            <span class="sunflower__leaf sunflower__leaf--2"></span>
+            <span class="sunflower__leaf sunflower__leaf--3"></span>
+            <span class="sunflower__leaf sunflower__leaf--4"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ground" aria-hidden="true">
+      <div class="grass" id="grass"></div>
+    </div>
+  </main>
+</body>
+</html>
